@@ -1,0 +1,198 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人主页 - 欢迎来到我的世界" />
+  <title>主页 | 个人网站</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">MySpace</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">首页</a>
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== Hero 区域 ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">你好，我是</p>
+        <h1 class="hero-name">你的名字</h1>
+        <p class="hero-tagline">全栈开发者 · 热爱创造 · 终身学习者</p>
+        <p class="hero-desc">
+          用代码构建数字世界，用设计传递美好体验。<br />
+          欢迎来到我的个人空间。
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">查看作品</a>
+          <a href="#contact" class="btn btn-outline">联系我</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-placeholder">👨‍💻</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 关于我 ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-content">
+        <div class="about-card">
+          <p>
+            这里写一段关于你自己的介绍。可以聊聊你的背景、兴趣、职业方向，
+            或者任何你想让别人了解的事情。保持真诚和自然就好。
+          </p>
+          <p>
+            比如：我是一名全栈开发者，对前端交互和用户体验有浓厚的兴趣。
+            业余时间喜欢折腾开源项目、写博客、摄影和打篮球。
+          </p>
+        </div>
+        <div class="about-info">
+          <div class="info-item">
+            <span class="info-label">📍 坐标</span>
+            <span class="info-value">中国 · 某城市</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">💼 职业</span>
+            <span class="info-value">全栈开发者</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">🎓 教育</span>
+            <span class="info-value">某某大学 · 计算机科学</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">📧 邮箱</span>
+            <span class="info-value">your@email.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 技能 ========== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">技能</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>前端</h3>
+          <ul>
+            <li>HTML / CSS / JavaScript</li>
+            <li>React / Vue</li>
+            <li>Tailwind / Sass</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>后端</h3>
+          <ul>
+            <li>Node.js / Python</li>
+            <li>Go / Java</li>
+            <li>RESTful API / GraphQL</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>工具 &amp; 平台</h3>
+          <ul>
+            <li>Git / Docker</li>
+            <li>Linux / Nginx</li>
+            <li>AWS / Vercel</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>设计</h3>
+          <ul>
+            <li>Figma / Sketch</li>
+            <li>UI / UX 设计</li>
+            <li>平面设计基础</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 项目 ========== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">项目</h2>
+      <div class="projects-grid">
+        <!-- 项目卡片模板 - 后续可复制修改 -->
+        <div class="project-card">
+          <div class="project-thumb">🖼️</div>
+          <div class="project-body">
+            <h3>项目名称</h3>
+            <p>简短的项目描述，说明这个项目做了什么、用了什么技术。</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">🔗 在线体验</a>
+              <a href="#" target="_blank">📦 源代码</a>
+            </div>
+          </div>
+        </div>
+        <!-- 第二个项目示例 -->
+        <div class="project-card">
+          <div class="project-thumb">🖼️</div>
+          <div class="project-body">
+            <h3>项目名称</h3>
+            <p>简短的项目描述，说明这个项目做了什么、用了什么技术。</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">📦 源代码</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 联系 ========== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">联系我</h2>
+      <p class="contact-subtitle">如果你想交流合作，欢迎通过以下方式找到我</p>
+      <div class="contact-links">
+        <a href="mailto:your@email.com" class="contact-item" title="邮箱">
+          <span class="contact-icon">📧</span>
+          <span>your@email.com</span>
+        </a>
+        <a href="https://github.com/yourname" target="_blank" class="contact-item" title="GitHub">
+          <span class="contact-icon">🐙</span>
+          <span>GitHub</span>
+        </a>
+        <!-- 你可以在这里添加更多联系方式 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 你的名字 · Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
