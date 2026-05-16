@@ -354,3 +354,112 @@ ul { list-style:none; }
   .section { padding:64px 0; }
   .hero-name { font-size:2.2rem; }
 }
+
+/* ============================================
+   Timeline (Experience Section)
+   ============================================ */
+.exp-block {
+  margin-bottom: 48px;
+}
+.exp-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.timeline {
+  position: relative;
+  padding-left: 28px;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 24px;
+}
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+.timeline-dot {
+  position: absolute;
+  left: -24px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg-secondary);
+}
+.timeline-content {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.timeline-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+.timeline-date {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.timeline-sub {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+.timeline-detail {
+  list-style: disc;
+  padding-left: 20px;
+}
+.timeline-detail li {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+.timeline-detail li:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================
+   Project Custom Styles
+   ============================================ */
+.project-period {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.project-detail {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+.project-detail li {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+  line-height: 1.6;
+}

@@ -3,193 +3,317 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="个人主页 - 欢迎来到我的世界" />
-  <title>主页 | 个人网站</title>
+  <meta name="description" content="扶嘉迪 - 个人主页 | C/C++ 工程师、QT 开发" />
+  <title>扶嘉迪 | 个人主页</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ========== 导航栏 ========== -->
+  <!-- Navbar -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo">MySpace</a>
+      <a href="#" class="logo">扶嘉迪</a>
       <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links" id="navLinks">
         <a href="#hero">首页</a>
         <a href="#about">关于</a>
-        <a href="#skills">技能</a>
+        <a href="#experience">经历</a>
         <a href="#projects">项目</a>
+        <a href="#skills">技能</a>
         <a href="#contact">联系</a>
       </nav>
     </div>
   </header>
 
-  <!-- ========== Hero 区域 ========== -->
+  <!-- Hero -->
   <section class="hero" id="hero">
     <div class="container hero-content">
       <div class="hero-text">
         <p class="hero-greeting">你好，我是</p>
-        <h1 class="hero-name">你的名字</h1>
-        <p class="hero-tagline">全栈开发者 · 热爱创造 · 终身学习者</p>
+        <h1 class="hero-name">扶嘉迪</h1>
+        <p class="hero-tagline">C/C++ 工程师 · QT 开发 · 算法部署</p>
         <p class="hero-desc">
-          用代码构建数字世界，用设计传递美好体验。<br />
-          欢迎来到我的个人空间。
+          湘潭大学（双一流）计算机硕士在读。<br />
+          专注 C/C++、QT 开发、SLAM 算法部署与无人系统。
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">查看作品</a>
+          <a href="#projects" class="btn btn-primary">查看项目</a>
           <a href="#contact" class="btn btn-outline">联系我</a>
         </div>
       </div>
       <div class="hero-avatar">
-        <div class="avatar-placeholder">👨‍💻</div>
+        <div class="avatar-placeholder">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="45" r="22" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+            <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="72" cy="40" r="4" fill="#38bdf8" opacity="0.6"/>
+            <circle cx="48" cy="40" r="4" fill="#38bdf8" opacity="0.6"/>
+          </svg>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== 关于我 ========== -->
+  <!-- About -->
   <section class="section" id="about">
     <div class="container">
       <h2 class="section-title">关于我</h2>
       <div class="about-content">
         <div class="about-card">
           <p>
-            这里写一段关于你自己的介绍。可以聊聊你的背景、兴趣、职业方向，
-            或者任何你想让别人了解的事情。保持真诚和自然就好。
+            你好！我是扶嘉迪，湘潭大学（双一流）计算机科学与技术专业硕士研究生。
+            我热衷于系统级开发与机器人技术，具备扎实的 C/C++ 编程基础和丰富的 QT 开发经验。
           </p>
           <p>
-            比如：我是一名全栈开发者，对前端交互和用户体验有浓厚的兴趣。
-            业余时间喜欢折腾开源项目、写博客、摄影和打篮球。
+            在 SLAM 算法部署、多传感器融合定位、无人系统控制等领域有多项目实践经验。
+            英语六级（CET6），具备良好的英文技术文档阅读能力。期待在 C/C++ 工程与 QT 开发方向上
+            贡献自己的力量。
           </p>
         </div>
         <div class="about-info">
           <div class="info-item">
             <span class="info-label">📍 坐标</span>
-            <span class="info-value">中国 · 某城市</span>
+            <span class="info-value">中国 · 湖南</span>
           </div>
           <div class="info-item">
-            <span class="info-label">💼 职业</span>
-            <span class="info-value">全栈开发者</span>
-          </div>
-          <div class="info-item">
-            <span class="info-label">🎓 教育</span>
-            <span class="info-value">某某大学 · 计算机科学</span>
+            <span class="info-label">🎯 目标岗位</span>
+            <span class="info-value">C/C++ 工程师 / QT 开发（实习）</span>
           </div>
           <div class="info-item">
             <span class="info-label">📧 邮箱</span>
-            <span class="info-value">your@email.com</span>
+            <span class="info-value">m15940568390@163.com</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">📞 电话</span>
+            <span class="info-value">19083202580</span>
           </div>
         </div>
       </div>
     </div>
   </section>
+  <!-- Experience -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title">教育 × 经历</h2>
 
-  <!-- ========== 技能 ========== -->
+      <!-- Education -->
+      <div class="exp-block">
+        <h3 class="exp-heading">🎓 教育背景</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>湘潭大学（双一流）</h3>
+                <span class="timeline-date">2024.8 - 至今</span>
+              </div>
+              <p class="timeline-sub">计算机科学与技术 · 硕士</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>沈阳工业大学</h3>
+                <span class="timeline-date">2020.9 - 2024.6</span>
+              </div>
+              <p class="timeline-sub">机械专业 · 本科</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship -->
+      <div class="exp-block">
+        <h3 class="exp-heading">💼 实习经历</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>深圳煜禾森科技有限公司</h3>
+                <span class="timeline-date">2025.6 - 2025.9</span>
+              </div>
+              <p class="timeline-sub">SLAM 算法实习生</p>
+              <ul class="timeline-detail">
+                <li>基于 ROS 将 SLAM 算法部署至无人小车嵌入式平台，完成激光雷达与 IMU 等多传感器集成与通信调试</li>
+                <li>设计覆盖多场景的测试方案对算法进行反复验证，记录定位精度、响应时间等 10+ 项关键指标</li>
+                <li>建立测试-反馈-优化闭环机制，累计撰写 30+ 份测试报告，协助算法工程师推动算法迭代改进</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Student Activities -->
+      <div class="exp-block">
+        <h3 class="exp-heading">👥 学生工作</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>朵朵开志愿者协会</h3>
+                <span class="timeline-date">2020.10 - 2022.9</span>
+              </div>
+              <p class="timeline-sub">组织部副部长 — 负责志愿活动宣传海报制作与活动统筹</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>机器人协会</h3>
+                <span class="timeline-date">2021.3 - 2021.7</span>
+              </div>
+              <p class="timeline-sub">成员 — 参与搬运机器人外形结构设计，学习 CAD 平面设计与 3D 打印技术</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">项目</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-thumb">🚢</div>
+          <div class="project-body">
+            <h3>无人船自主航行关键技术研究</h3>
+            <p class="project-period">2024.8 - 至今</p>
+            <p>基于百度 Apollo 自动驾驶平台实现无人船自动避障与多传感器融合定位。</p>
+            <ul class="project-detail">
+              <li>实现无人船自动避障，处理三维激光雷达点云与单目相机图像数据</li>
+              <li>设计融合算法识别点云与图像中的障碍物，结合 GPS 与惯导系统实现实时定位与避障</li>
+              <li>完成多传感器联合标定与数据同步，保障系统在复杂水域环境下的稳定运行</li>
+            </ul>
+            <div class="project-tags">
+              <span>Apollo</span>
+              <span>LiDAR</span>
+              <span>GPS/INS</span>
+              <span>C++</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumb">💻</div>
+          <div class="project-body">
+            <h3>QT 软件开发</h3>
+            <p class="project-period">2024.8 - 至今</p>
+            <p>无人船控制软件从 MFC 框架到 QT 框架的全面迁移与功能开发。</p>
+            <ul class="project-detail">
+              <li>主导无人船控制软件从 MFC 到 QT 的全面迁移，解决跨平台兼容性与架构升级问题</li>
+              <li>独立完成串口数据收发、地图导航、实时定位等核心功能模块的代码编写与调试</li>
+              <li>优化软件架构提升代码可维护性，确保新旧框架功能无缝衔接与性能稳定过渡</li>
+            </ul>
+            <div class="project-tags">
+              <span>QT</span>
+              <span>C++</span>
+              <span>MFC</span>
+              <span>串口通信</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumb">🤖</div>
+          <div class="project-body">
+            <h3>SLAM 算法部署与测试</h3>
+            <p class="project-period">2025.6 - 2025.9</p>
+            <p>基于 ROS 的无人小车 SLAM 算法嵌入式部署与全流程测试调优。</p>
+            <ul class="project-detail">
+              <li>激光雷达与 IMU 等多传感器集成与通信调试</li>
+              <li>多场景测试方案设计，记录 10+ 项关键性能指标</li>
+              <li>建立测试-反馈-优化闭环，撰写 30+ 份测试报告</li>
+            </ul>
+            <div class="project-tags">
+              <span>ROS</span>
+              <span>SLAM</span>
+              <span>LiDAR</span>
+              <span>IMU</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Skills -->
   <section class="section section-alt" id="skills">
     <div class="container">
       <h2 class="section-title">技能</h2>
       <div class="skills-grid">
         <div class="skill-category">
-          <h3>前端</h3>
+          <h3>⌨️ 编程语言</h3>
           <ul>
-            <li>HTML / CSS / JavaScript</li>
-            <li>React / Vue</li>
-            <li>Tailwind / Sass</li>
+            <li>C / C++</li>
+            <li>Python</li>
+            <li>MATLAB</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>后端</h3>
+          <h3>🧊 框架与库</h3>
           <ul>
-            <li>Node.js / Python</li>
-            <li>Go / Java</li>
-            <li>RESTful API / GraphQL</li>
+            <li>QT / MFC</li>
+            <li>ROS</li>
+            <li>PyTorch / OpenCV</li>
+            <li>Apollo 自动驾驶平台</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>工具 &amp; 平台</h3>
+          <h3>🔧 工具与平台</h3>
           <ul>
+            <li>Linux 系统操作</li>
             <li>Git / Docker</li>
-            <li>Linux / Nginx</li>
-            <li>AWS / Vercel</li>
+            <li>MySQL</li>
+            <li>CAD 平面设计</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>设计</h3>
+          <h3>🌐 其他</h3>
           <ul>
-            <li>Figma / Sketch</li>
-            <li>UI / UX 设计</li>
-            <li>平面设计基础</li>
+            <li>英语六级（CET6）</li>
+            <li>Office 办公软件</li>
+            <li>英文技术文档阅读</li>
+            <li>3D 打印技术</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== 项目 ========== -->
-  <section class="section" id="projects">
-    <div class="container">
-      <h2 class="section-title">项目</h2>
-      <div class="projects-grid">
-        <!-- 项目卡片模板 - 后续可复制修改 -->
-        <div class="project-card">
-          <div class="project-thumb">🖼️</div>
-          <div class="project-body">
-            <h3>项目名称</h3>
-            <p>简短的项目描述，说明这个项目做了什么、用了什么技术。</p>
-            <div class="project-tags">
-              <span>React</span>
-              <span>Node.js</span>
-              <span>MongoDB</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank">🔗 在线体验</a>
-              <a href="#" target="_blank">📦 源代码</a>
-            </div>
-          </div>
-        </div>
-        <!-- 第二个项目示例 -->
-        <div class="project-card">
-          <div class="project-thumb">🖼️</div>
-          <div class="project-body">
-            <h3>项目名称</h3>
-            <p>简短的项目描述，说明这个项目做了什么、用了什么技术。</p>
-            <div class="project-tags">
-              <span>Python</span>
-              <span>Flask</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank">📦 源代码</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== 联系 ========== -->
-  <section class="section section-alt" id="contact">
+  <!-- Contact -->
+  <section class="section" id="contact">
     <div class="container">
       <h2 class="section-title">联系我</h2>
-      <p class="contact-subtitle">如果你想交流合作，欢迎通过以下方式找到我</p>
+      <p class="contact-subtitle">如果你有实习机会或合作意向，欢迎随时联系</p>
       <div class="contact-links">
-        <a href="mailto:your@email.com" class="contact-item" title="邮箱">
+        <a href="mailto:m15940568390@163.com" class="contact-item" title="邮箱">
           <span class="contact-icon">📧</span>
-          <span>your@email.com</span>
+          <span>m15940568390@163.com</span>
         </a>
-        <a href="https://github.com/yourname" target="_blank" class="contact-item" title="GitHub">
+        <a href="https://github.com/jiadi-fu" target="_blank" class="contact-item" title="GitHub">
           <span class="contact-icon">🐙</span>
-          <span>GitHub</span>
+          <span>jiadi-fu</span>
         </a>
-        <!-- 你可以在这里添加更多联系方式 -->
+        <a href="tel:19083202580" class="contact-item" title="电话">
+          <span class="contact-icon">📞</span>
+          <span>19083202580</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ========== 页脚 ========== -->
+  <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 你的名字 · Built with ❤️</p>
+      <p>&copy; 2026 扶嘉迪 · Built with ❤️</p>
     </div>
   </footer>
 
