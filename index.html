@@ -219,10 +219,72 @@
     </div>
   </section>
   <!-- Projects -->
-  <section class="section" id="projects">
+        <section class="section" id="projects">
     <div class="container">
       <h2 class="section-title">项目</h2>
       <div class="projects-grid">
+
+        <div class="project-card project-featured">
+          <div class="project-thumb">📡</div>
+          <div class="project-body">
+            <div class="project-badge">自研软件</div>
+            <h3>串口助手 v2.0 — GNSS/INS 数据分析平台</h3>
+            <p class="project-period">2025 - 至今</p>
+            <p>基于 Python 独立开发的全功能串口通信与 GNSS/INS 数据分析桌面软件，采用模块化架构设计，具备工业级日志系统与实时可视化能力。</p>
+            <div class="project-tech-grid">
+              <div class="tech-item">
+                <strong>核心技术栈</strong>
+                <ul>
+                  <li>Tkinter + Matplotlib 嵌入式 GUI</li>
+                  <li>pyserial 多线程串口通信框架</li>
+                  <li>NumPy 实时数据运算与坐标转换</li>
+                  <li>多算法引擎（纯惯性 / 对称阻尼 / 自适应阻尼）</li>
+                </ul>
+              </div>
+              <div class="tech-item">
+                <strong>核心功能</strong>
+                <ul>
+                  <li>串口配置与多模式收发（ASCII/HEX/行模式）</li>
+                  <li>实时 GNSS 解状态指示灯（固定解/浮点解/单点解）</li>
+                  <li>轨迹实时绘图与 INS 算法对比分析</li>
+                  <li>WGS-84 ↔ ENU 大地坐标与局部坐标互转</li>
+                  <li>四层日志系统（诊断 / 会话 / HEX / 二进制）</li>
+                </ul>
+              </div>
+              <div class="tech-item">
+                <strong>高级功能</strong>
+                <ul>
+                  <li>Plotly + OpenStreetMap 在线轨迹地图</li>
+                  <li>CesiumJS 3D 地球轨迹展示（本地 HTTP 服务器）</li>
+                  <li>IMU 静置零偏实时标定</li>
+                  <li>自适应增益阻尼算法（自动调节 INS 阻尼强度）</li>
+                  <li>数据回放（倍速播放 + 地图瓦片背景）</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-highlights">
+              <h4>技术亮点</h4>
+              <ul>
+                <li><strong>方向余弦矩阵（DCM）</strong>姿态表示，反对称矩阵实现陀螺积分</li>
+                <li><strong>自适应阻尼算法</strong>：根据角速度大小自动调节阻尼增益，直行强阻尼抑制漂移，转弯弱阻尼不干涉运动</li>
+                <li><strong>多算法对比框架</strong>：纯惯性推算→增强惯性→对称阻尼→自适应阻尼，实时对比 ENU 位置误差</li>
+                <li><strong>DCM 正交化</strong>：姿态矩阵正交性校正，避免数值误差累积</li>
+                <li><strong>NovAtel 协议深度解析</strong>：INSPVAXA / RAWIMUA / RAWIMUSA / BESTGNSSPOS 报文解析</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Tkinter</span>
+              <span>NumPy</span>
+              <span>Matplotlib</span>
+              <span>pyserial</span>
+              <span>INS/GNSS</span>
+              <span>DCM</span>
+              <span>CesiumJS</span>
+              <span>Plotly</span>
+            </div>
+          </div>
+        </div>
 
         <div class="project-card">
           <div class="project-thumb">🚢</div>
@@ -231,15 +293,17 @@
             <p class="project-period">2024.8 - 至今</p>
             <p>基于百度 Apollo 自动驾驶平台实现无人船自动避障与多传感器融合定位。</p>
             <ul class="project-detail">
-              <li>实现无人船自动避障，处理三维激光雷达点云与单目相机图像数据</li>
+              <li>基于百度 Apollo 平台实现无人船自动避障，处理三维激光雷达点云与单目相机图像数据</li>
               <li>设计融合算法识别点云与图像中的障碍物，结合 GPS 与惯导系统实现实时定位与避障</li>
               <li>完成多传感器联合标定与数据同步，保障系统在复杂水域环境下的稳定运行</li>
+              <li>应用 <strong>WGS-84 大地坐标系</strong> 与 <strong>ENU 局部坐标系</strong> 转换，实现厘米级定位</li>
             </ul>
             <div class="project-tags">
               <span>Apollo</span>
               <span>LiDAR</span>
               <span>GPS/INS</span>
               <span>C++</span>
+              <span>传感器融合</span>
             </div>
           </div>
         </div>
@@ -247,11 +311,11 @@
         <div class="project-card">
           <div class="project-thumb">💻</div>
           <div class="project-body">
-            <h3>QT 软件开发</h3>
+            <h3>无人船控制软件 QT 迁移</h3>
             <p class="project-period">2024.8 - 至今</p>
             <p>无人船控制软件从 MFC 框架到 QT 框架的全面迁移与功能开发。</p>
             <ul class="project-detail">
-              <li>主导无人船控制软件从 MFC 到 QT 的全面迁移，解决跨平台兼容性与架构升级问题</li>
+              <li>主导控制软件从 MFC 到 QT 的全面迁移，解决跨平台兼容性与架构升级问题</li>
               <li>独立完成串口数据收发、地图导航、实时定位等核心功能模块的代码编写与调试</li>
               <li>优化软件架构提升代码可维护性，确保新旧框架功能无缝衔接与性能稳定过渡</li>
             </ul>
@@ -267,72 +331,89 @@
         <div class="project-card">
           <div class="project-thumb">🤖</div>
           <div class="project-body">
-            <h3>SLAM 算法部署与测试</h3>
+            <h3>SLAM 算法部署与全流程测试</h3>
             <p class="project-period">2025.6 - 2025.9</p>
-            <p>基于 ROS 的无人小车 SLAM 算法嵌入式部署与全流程测试调优。</p>
+            <p>基于 ROS 的无人小车 SLAM 算法嵌入式部署与全流程测试调优体系。</p>
             <ul class="project-detail">
-              <li>激光雷达与 IMU 等多传感器集成与通信调试</li>
-              <li>多场景测试方案设计，记录 10+ 项关键性能指标</li>
-              <li>建立测试-反馈-优化闭环，撰写 30+ 份测试报告</li>
+              <li>搭建多传感器集成平台：激光雷达与 IMU 联合标定与通信调试</li>
+              <li>设计覆盖多场景的标准化测试方案，记录 10+ 项关键性能指标</li>
+              <li>建立<strong>测试-反馈-优化闭环机制</strong>，累计撰写 30+ 份测试报告推动算法迭代</li>
             </ul>
             <div class="project-tags">
               <span>ROS</span>
               <span>SLAM</span>
               <span>LiDAR</span>
               <span>IMU</span>
+              <span>测试自动化</span>
             </div>
           </div>
         </div>
 
       </div>
     </div>
-  </section>
-  <!-- Skills -->
-  <section class="section section-alt" id="skills">
+  </section>  <section class="section section-alt" id="skills">
     <div class="container">
-      <h2 class="section-title">技能</h2>
+      <h2 class="section-title">??</h2>
       <div class="skills-grid">
         <div class="skill-category">
-          <h3>⌨️ 编程语言</h3>
+          <h3>⌨ ????</h3>
           <ul>
-            <li>C / C++</li>
-            <li>Python</li>
+            <li>C / C++ <span class="skill-level">(??)</span></li>
+            <li>Python <span class="skill-level">(??)</span></li>
             <li>MATLAB</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>🧊 框架与库</h3>
+          <h3>💻 GUI ??</h3>
           <ul>
-            <li>QT / MFC</li>
-            <li>ROS</li>
-            <li>PyTorch / OpenCV</li>
-            <li>Apollo 自动驾驶平台</li>
+            <li>QT (QWidget / QML)</li>
+            <li>MFC ????</li>
+            <li>Tkinter ????</li>
+            <li>CesiumJS 3D ???</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>🔧 工具与平台</h3>
+          <h3>🚢 ?? / ???</h3>
           <ul>
-            <li>Linux 系统操作</li>
+            <li>ROS ?????</li>
+            <li>SLAM ????</li>
+            <li>INS/GNSS ????</li>
+            <li>????????</li>
+            <li>Apollo ??????</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>📊 ????</h3>
+          <ul>
+            <li>NumPy / Matplotlib</li>
+            <li>NovAtel ????</li>
+            <li>WGS-84 / ENU ????</li>
+            <li>pyserial ????</li>
+            <li>Plotly / OpenStreetMap</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>🔧 ?????</h3>
+          <ul>
+            <li>Linux ????</li>
             <li>Git / Docker</li>
+            <li>PyTorch / OpenCV</li>
             <li>MySQL</li>
-            <li>CAD 平面设计</li>
+            <li>PyInstaller ????</li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>🌐 其他</h3>
+          <h3>🌍 ??</h3>
           <ul>
-            <li>英语六级（CET6）</li>
-            <li>Office 办公软件</li>
-            <li>英文技术文档阅读</li>
-            <li>3D 打印技术</li>
+            <li>?????CET6?</li>
+            <li>????????</li>
+            <li>?????</li>
+            <li>CAD ???? / 3D ??</li>
           </ul>
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section" id="contact">
+  </section><section class="section" id="contact">
     <div class="container">
       <h2 class="section-title">联系我</h2>
       <p class="contact-subtitle">如果你有实习机会或合作意向，欢迎随时联系</p>
