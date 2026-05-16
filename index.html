@@ -45,11 +45,54 @@
       </div>
       <div class="hero-avatar">
         <div class="avatar-placeholder">
-          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-            <circle cx="60" cy="45" r="22" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
-            <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-            <circle cx="72" cy="40" r="4" fill="#38bdf8" opacity="0.6"/>
-            <circle cx="48" cy="40" r="4" fill="#38bdf8" opacity="0.6"/>
+          <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background circle with gradient -->
+            <defs>
+              <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+              <linearGradient id="avatarGlow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.1"/>
+              </linearGradient>
+            </defs>
+            <!-- Outer glow ring -->
+            <circle cx="100" cy="100" r="96" fill="url(#avatarGlow)"/>
+            <circle cx="100" cy="100" r="96" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.3"/>
+            <!-- Avatar background -->
+            <circle cx="100" cy="100" r="92" fill="url(#avatarBg)" stroke="#334155" stroke-width="1.5"/>
+            <!-- Shoulders / Body -->
+            <path d="M50 175c0-20 12-45 50-45s50 25 50 45" stroke="#38bdf8" stroke-width="2" fill="#1e293b" stroke-linecap="round" stroke-opacity="0.8"/>
+            <!-- Collar hint -->
+            <line x1="80" y1="135" x2="90" y2="150" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.4"/>
+            <line x1="120" y1="135" x2="110" y2="150" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.4"/>
+            <!-- Head -->
+            <circle cx="100" cy="78" r="34" stroke="#38bdf8" stroke-width="2" fill="none" stroke-opacity="0.9"/>
+            <!-- Hair -->
+            <path d="M70 70 Q70 42 100 38 Q130 42 130 70" stroke="#38bdf8" stroke-width="2" fill="none" stroke-opacity="0.5"/>
+            <path d="M74 62 Q100 50 126 62" stroke="#38bdf8" stroke-width="2" fill="none" stroke-opacity="0.3"/>
+            <!-- Glasses -->
+            <rect x="76" y="68" width="20" height="14" rx="3" stroke="#38bdf8" stroke-width="1.8" fill="none" stroke-opacity="0.7"/>
+            <rect x="104" y="68" width="20" height="14" rx="3" stroke="#38bdf8" stroke-width="1.8" fill="none" stroke-opacity="0.7"/>
+            <line x1="96" y1="75" x2="104" y2="75" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.7"/>
+            <line x1="96" y1="70" x2="76" y2="66" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+            <line x1="104" y1="70" x2="124" y2="66" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+            <!-- Eyes (behind glasses) -->
+            <circle cx="86" cy="75" r="2" fill="#38bdf8" stroke-opacity="0.8"/>
+            <circle cx="114" cy="75" r="2" fill="#38bdf8" stroke-opacity="0.8"/>
+            <!-- Nose -->
+            <path d="M100 80 L98 87 L102 87 Z" stroke="#38bdf8" stroke-width="1" fill="none" stroke-opacity="0.5"/>
+            <!-- Smile -->
+            <path d="M90 93 Q100 100 110 93" stroke="#38bdf8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-opacity="0.6"/>
+            <!-- Code brackets decoration -->
+            <text x="44" y="112" fill="#38bdf8" font-size="11" font-family="monospace" opacity="0.4">&lt;/&gt;</text>
+            <text x="144" y="132" fill="#a78bfa" font-size="9" font-family="monospace" opacity="0.3">{ }</text>
+            <!-- Subtle dots pattern -->
+            <circle cx="45" cy="45" r="1.5" fill="#38bdf8" opacity="0.2"/>
+            <circle cx="155" cy="55" r="1" fill="#a78bfa" opacity="0.2"/>
+            <circle cx="40" cy="140" r="1" fill="#38bdf8" opacity="0.15"/>
+            <circle cx="160" cy="160" r="1.5" fill="#a78bfa" opacity="0.15"/>
           </svg>
         </div>
       </div>
